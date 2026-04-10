@@ -1,0 +1,25 @@
+# Compiled Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data (Datasets shouldn't be pushed to Git)
+data/
+*.csv
+
+# Saved Models
+models/
+*.zip
+
+# Visualizations & Logs
+outputs/
+v2g_logs/
+*.png
+
+# Ignore Tests
+src/test.py
+test.py
+
+# System
+.vs/
+.DS_Store
