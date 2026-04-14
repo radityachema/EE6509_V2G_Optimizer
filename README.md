@@ -8,9 +8,9 @@ The core objective is to maximize daily net profit by exploiting Time-of-Use (To
 
 The optimization engine models a continuous V2G arbitrage problem constrained by physical EV driving parameters.
 
-- Objective Function: Maximize Arbitrage Revenue. Given vector u (charging/discharging current limits bounded between [-1.0, 1.0]) and external grid price p(t), maximize Sum(-u(t) * p(t) * dt) while strictly avoiding and penalizing stranded battery conditions.
-- Physical Battery Dynamics: The battery State of Charge S(t) must obey continuous transition physics: S(t+1) = S(t) + u(t) * 5.0 - E(t), where E(t) represents the external deterministic required commute energy.
-- Bounding Constraints: S(t) must be bounded strictly between 0% and 100%. If the EV is isolated remotely ("Driving"), u(t) is logically clamped to 0. 
+- Objective Function: Maximize Arbitrage Revenue. Given vector u (charging/discharging current limits bounded between [-1.0, 1.0]) and external grid price $p(t)$, $$maximize sum(-u(t) * p(t) * dt)$$ while strictly avoiding and penalizing stranded battery conditions.
+- Physical Battery Dynamics: The battery State of Charge S(t) must obey continuous transition physics: $S(t+1) = S(t) + u(t) * 5.0 - E(t)$, where $E(t)$ represents the external deterministic required commute energy.
+- Bounding Constraints: S(t) must be bounded strictly between 0% and 100%. If the EV is isolated remotely ("Driving"), $u(t)$ is logically clamped to 0. 
 
 ## Benchmark Solutions
 
